@@ -130,6 +130,14 @@ function App() {
     setTimeout(() => setDemoLoaded(false), 3000);
   };
 
+  // Opening the site with #demo at the end of the address shows sample data,
+  // unless this browser already holds an assessment.
+  useEffect(() => {
+    if (window.location.hash === '#demo' && Object.keys(assessments).length === 0) {
+      handleLoadDemoData();
+    }
+  }, []);
+
   // Calculate dynamic dashboard data
   const dashboardData = useMemo(() => {
     const scores: Record<string, { total: number, count: number }> = {
@@ -182,7 +190,7 @@ function App() {
             onClick={() => setShowSignatureModal(true)}
             className="px-3.5 py-2 rounded bg-white border border-slate-300 text-slate-700 text-sm font-medium hover:bg-slate-50 transition-colors flex items-center shadow-sm"
           >
-            <FileSignature className="w-4 h-4 mr-2 text-blue-600" /> Signature & Sign-Off
+            <FileSignature className="w-4 h-4 mr-2 text-blue-600" /> Sign-Off
           </button>
 
           <PDFDownloadLink
@@ -234,7 +242,7 @@ function App() {
             <div className="flex justify-between items-center border-b pb-3">
               <div className="flex items-center space-x-2">
                 <FileSignature className="w-5 h-5 text-blue-600" />
-                <h3 className="text-lg font-bold text-slate-900">Assessor Signature & Sign-Off</h3>
+                <h3 className="text-lg font-bold text-slate-900">Assessor Sign-Off</h3>
               </div>
               <button
                 onClick={() => setShowSignatureModal(false)}
@@ -290,10 +298,10 @@ function App() {
                   />
                 </div>
                 <div>
-                  <label className="block text-xs font-semibold uppercase text-slate-600 mb-1">Digital Signature Text</label>
+                  <label className="block text-xs font-semibold uppercase text-slate-600 mb-1">Typed sign-off</label>
                   <input
                     type="text"
-                    placeholder="e.g. Electronically Verified by Dr. Alex Mercer"
+                    placeholder="e.g. Approved by Dr. Alex Mercer"
                     className="w-full p-2 border rounded-md focus:ring-1 focus:ring-blue-500 focus:outline-none"
                     value={signatureDetails.signatureText}
                     onChange={(e) => setSignatureDetails(prev => ({ ...prev, signatureText: e.target.value }))}

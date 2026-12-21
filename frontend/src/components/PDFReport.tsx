@@ -97,7 +97,7 @@ const PDFReport: React.FC<PDFReportProps> = ({ assessments, aiSuggestions, dashb
         <View style={styles.section}>
           <Text style={styles.sectionTitle}>3. Assessment Sign-Off & Authorization</Text>
           <Text style={{ fontSize: 9, color: '#475569' }}>
-            By signing below, the designated lead assessor certifies that this NIST CSF 2.0 self-assessment has been conducted thoroughly and accurately reflects the organization's current cybersecurity posture.
+            By typing their name below, the lead assessor confirms that this NIST CSF 2.0 self-assessment has been conducted thoroughly and accurately reflects the organization's current cybersecurity posture.
           </Text>
 
           <View style={styles.signatureBox}>
@@ -114,10 +114,10 @@ const PDFReport: React.FC<PDFReportProps> = ({ assessments, aiSuggestions, dashb
 
             <View style={styles.signatureRow}>
               <View style={styles.signatureField}>
-                <Text style={styles.signatureText}>Digital Signature / Authorization:</Text>
+                <Text style={styles.signatureText}>Typed sign-off (not a digital signature):</Text>
                 <View style={styles.signatureLine} />
                 <Text style={{ fontSize: 8, color: '#64748b', fontStyle: 'italic' }}>
-                  {signatureDetails?.signatureText || '[ Authorized Signature ]'}
+                  {signatureDetails?.signatureText || '[ Not signed off ]'}
                 </Text>
               </View>
 

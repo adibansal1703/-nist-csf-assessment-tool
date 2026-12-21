@@ -1,80 +1,72 @@
-# NIST CSF 2.0 Self-Assessment & Cybersecurity Profile Tool
+# NIST CSF 2.0 self-assessment tool
 
-A modern, full-stack enterprise web application for conducting, visualizing, and reporting cybersecurity self-assessments based on the **NIST Cybersecurity Framework (CSF) 2.0**.
+Score an organisation against the [NIST Cybersecurity Framework (CSF) 2.0](https://www.nist.gov/cyberframework), see where the gaps are, and export a PDF report.
 
-![NIST CSF 2.0 Assessment Tool](https://img.shields.io/badge/Framework-NIST%20CSF%202.0-blue.svg)
-![React](https://img.shields.io/badge/Frontend-React%2018%20%7C%20TypeScript-61dafb.svg)
-![Tailwind](https://img.shields.io/badge/UI-Tailwind%20CSS-38bdf8.svg)
-![Backend](https://img.shields.io/badge/Backend-FastAPI%20%7C%20Python-009688.svg)
-![AI](https://img.shields.io/badge/AI-Google%20Gemini-8e44ad.svg)
+**[Open the live demo](https://adibansal1703.github.io/-nist-csf-assessment-tool/#demo)** (loads sample data for a made-up company)
 
----
+![Gap analysis screen: 16 gaps found, with the current score, target score, severity and suggested action for each outcome](docs/gaps.png)
 
-## 🚀 Key Features
+## What it does
 
-- **NIST CSF 2.0 Framework Guidance**: Evaluates cybersecurity maturity across all **6 Core Functions**:
-  - `GOVERN (GV)` | `IDENTIFY (ID)` | `PROTECT (PR)` | `DETECT (DE)` | `RESPOND (RS)` | `RECOVER (RC)`
-- **Interactive Maturity Scoring**: Rate current & target maturity levels (0%, 25%, 50%, 75%, 100%) with evidence documentation notes.
-- **Implementation Tiers Assessment**: Evaluate organizational risk management practices (Tiers 1-4) at the Category level.
-- **AI-Powered Evidence Analysis**: Leverages **Google Gemini AI** to automatically evaluate audit evidence notes and suggest maturity scores with tailored remediation guidance.
-- **Real-Time Visual Analytics**: Interactive Radar Charts and progress bars visualizing maturity across functions.
-- **Gap Analysis Matrix**: Automatically detects severity gaps (High, Medium, Low) between current vs. target scores.
-- **Assessor Signature & Sign-Off**: Official assessor authorization module (Lead Assessor, Title, Org, Date, and Digital Signature line).
-- **Executive PDF Report Export**: Generates client-ready, downloadable PDF reports complete with executive summaries, gap tables, and signed authorization blocks.
-- **1-Click Demo Mode**: Built-in test data loader for instantaneous live demonstrations.
-- **Resilient Offline Fallback**: Client-side fallback framework ensures seamless operation even during network outages.
+- Lists all **106 outcomes** in CSF 2.0 (6 Functions, 22 Categories) in NIST's own wording. An automated test checks the list against the published framework.
+- Records a current score, a target score and evidence notes for each outcome.
+- Records a CSF Tier (1 to 4) for each Category.
+- Labels the gap between current and target as high, medium or low.
+- Exports a PDF report with a typed sign-off.
+- Can suggest a score and a next step from your notes, using Google Gemini. This part is optional and needs the backend.
 
----
+![Dashboard with a radar chart and a progress bar for each of the six CSF Functions](docs/dashboard.png)
 
-## 🛠 Tech Stack
+## Limits
 
-### Frontend
-- **Framework**: React 18 (Vite) with TypeScript
-- **Styling**: Tailwind CSS & Lucide Icons
-- **Data Visualization**: Recharts (Radar Chart)
-- **PDF Generation**: `@react-pdf/renderer`
+- The 0 to 100% scores are this tool's own scale. CSF 2.0 doesn't define maturity scores.
+- The sign-off is typed text, not a digital signature.
+- AI suggestions can be wrong, so a person should make the final call. Using them sends your notes to Google, so don't include confidential evidence.
+- This is an aid for self-assessment, not an audit or a certification. It isn't affiliated with NIST.
 
-### Backend
-- **API Framework**: FastAPI (Python 3)
-- **Database**: SQLAlchemy ORM with SQLite
-- **AI Engine**: Google Gemini API (`google-generativeai`)
+## How it's built
 
----
+| Part | Technology |
+|---|---|
+| Web app | React, TypeScript, Tailwind CSS, Recharts, React-PDF |
+| Backend (optional) | Python, FastAPI, SQLAlchemy, SQLite |
+| AI review (optional) | Google Gemini API |
+| Checks and hosting | GitHub Actions, GitHub Pages |
 
-## 📸 Application Screenshots & Flow
+The web app and the backend share one list of outcomes, [`backend/seed_data.json`](backend/seed_data.json). Your scores are saved in your browser, not on a server.
 
-1. **Dashboard**: Interactive radar chart summarizing current vs target maturity across all 6 NIST CSF functions.
-2. **Maturity Wizard**: Detailed subcategory scoring, evidence entry, and AI analysis.
-3. **Tiers Assessment**: Category-level risk management tier evaluation (Tiers 1-4).
-4. **Gap Analysis**: Detailed table highlighting severity levels and AI recommendations.
-5. **PDF Exporter**: Executive PDF report generation with official Assessor Signature block.
+## Run it on your computer
 
----
+The web app works on its own:
 
-## ⚡ Quick Start & Installation
-
-### 1. Backend Setup
-```bash
-cd backend
-python -m venv venv
-# On Windows
-venv\Scripts\activate
-# On macOS/Linux
-source venv/bin/activate
-
-pip install -r requirements.txt
-python seed.py
-uvicorn main:app --reload --port 8000
-```
-*API will run at `http://localhost:8000` with Interactive Docs at `http://localhost:8000/docs`*
-
-### 2. Frontend Setup
 ```bash
 cd frontend
 npm install
 npm run dev
 ```
-*Frontend will run at `http://localhost:5173`*
 
----
+Then open http://localhost:5173.
 
+To add the backend and the AI review, copy `.env.example` to `.env`, put your Gemini API key in it, and run this in a second terminal:
+
+```bash
+cd backend
+python -m venv venv
+venv\Scripts\activate        # on macOS or Linux: source venv/bin/activate
+pip install -r requirements.txt
+python seed.py
+uvicorn main:app --reload --port 8000
+```
+
+If you ran an older version, delete `backend/nist_csf.db` before `python seed.py`, so the old list isn't kept.
+
+To check the outcome list against CSF 2.0:
+
+```bash
+cd backend
+python -m unittest
+```
+
+## Source
+
+Outcome wording is from [NIST CSWP 29, The NIST Cybersecurity Framework (CSF) 2.0](https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf), Appendix A (February 26, 2024).
