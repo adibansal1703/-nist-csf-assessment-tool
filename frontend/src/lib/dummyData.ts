@@ -5,7 +5,7 @@ export const DUMMY_SIGNATURE: SignatureDetails = {
   assessorTitle: 'Chief Information Security Officer (CISO)',
   organizationName: 'Apex Global Technologies',
   assessmentDate: new Date().toISOString().split('T')[0],
-  signatureText: 'Electronically Verified & Approved by Dr. Alex Mercer',
+  signatureText: 'Approved by Dr. Alex Mercer (sample data)',
 };
 
 export const DUMMY_TIERS: Record<string, number> = {
@@ -110,8 +110,8 @@ export const DUMMY_ASSESSMENTS: Record<string, SubcategoryAssessment> = {
     target_score: '100',
     evidence_notes: 'SIEM log ingestion active for primary firewalls and domain controllers. Endpoint EDR telemetry active.',
   },
-  'DE.AE-01': {
-    subcategory_id: 'DE.AE-01',
+  'DE.AE-02': {
+    subcategory_id: 'DE.AE-02',
     maturity_score: '25',
     target_score: '75',
     evidence_notes: 'Basic alert rules configured in SIEM. Need dedicated SOC analyst coverage for 24/7 triaging.',
@@ -124,8 +124,8 @@ export const DUMMY_ASSESSMENTS: Record<string, SubcategoryAssessment> = {
     target_score: '100',
     evidence_notes: 'Incident Response (IR) playbook updated. Tabletop exercise completed with executive leadership in Q2.',
   },
-  'RS.AN-01': {
-    subcategory_id: 'RS.AN-01',
+  'RS.AN-03': {
+    subcategory_id: 'RS.AN-03',
     maturity_score: '50',
     target_score: '75',
     evidence_notes: 'Forensic retainer active with external incident response firm. Post-incident root cause reviews documented.',
@@ -138,8 +138,8 @@ export const DUMMY_ASSESSMENTS: Record<string, SubcategoryAssessment> = {
     target_score: '100',
     evidence_notes: 'Disaster recovery plan established with automated offsite database replication. Annual failover test scheduled.',
   },
-  'RC.CO-01': {
-    subcategory_id: 'RC.CO-01',
+  'RC.CO-04': {
+    subcategory_id: 'RC.CO-04',
     maturity_score: '25',
     target_score: '75',
     evidence_notes: 'PR communication template created, but external stakeholder notification procedures need formalization.',
@@ -172,7 +172,7 @@ export const DUMMY_AI_SUGGESTIONS: Record<string, any> = {
     justification: 'Automated vulnerability scanning is active, but remediation workflows lack automated ticketing integration.',
     recommendation: 'Integrate vulnerability scanner alerts directly into Jira/ServiceNow to automate patch assignment SLAs.',
   },
-  'DE.AE-01': {
+  'DE.AE-02': {
     suggested_score: '25',
     justification: 'Basic SIEM alert rules exist, but off-hours alerts lack real-time human triage.',
     recommendation: 'Partner with a Managed Detection & Response (MDR) provider for 24/7 SOC coverage and automated playbook containment.',
@@ -182,7 +182,7 @@ export const DUMMY_AI_SUGGESTIONS: Record<string, any> = {
     justification: 'Disaster recovery backups are replicated, but full environment failover has not been validated under load.',
     recommendation: 'Conduct a simulated full-scale DR failover exercise bi-annually to validate RTO/RPO targets.',
   },
-  'RC.CO-01': {
+  'RC.CO-04': {
     suggested_score: '25',
     justification: 'Basic PR communication templates exist, but lack pre-approved legal and regulatory disclosure workflows.',
     recommendation: 'Draft and pre-authorize incident response communication playbooks with legal and compliance departments.',

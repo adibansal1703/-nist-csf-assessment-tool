@@ -5,7 +5,7 @@
     "category_id": "GV.OC",
     "category_name": "Organizational Context",
     "subcategory_id": "GV.OC-01",
-    "subcategory_text": "The organizational mission is understood and informs cybersecurity risk management decisions."
+    "subcategory_text": "The organizational mission is understood and informs cybersecurity risk management"
   },
   {
     "function_id": "GV",
@@ -13,7 +13,7 @@
     "category_id": "GV.OC",
     "category_name": "Organizational Context",
     "subcategory_id": "GV.OC-02",
-    "subcategory_text": "Internal and external stakeholders are understood, and their needs regarding cybersecurity risk are considered."
+    "subcategory_text": "Internal and external stakeholders are understood, and their needs and expectations regarding cybersecurity risk management are understood and considered"
   },
   {
     "function_id": "GV",
@@ -21,7 +21,7 @@
     "category_id": "GV.OC",
     "category_name": "Organizational Context",
     "subcategory_id": "GV.OC-03",
-    "subcategory_text": "Legal, regulatory, and contractual requirements regarding cybersecurity are understood and managed."
+    "subcategory_text": "Legal, regulatory, and contractual requirements regarding cybersecurity — including privacy and civil liberties obligations — are understood and managed"
   },
   {
     "function_id": "GV",
@@ -29,7 +29,7 @@
     "category_id": "GV.OC",
     "category_name": "Organizational Context",
     "subcategory_id": "GV.OC-04",
-    "subcategory_text": "Critical objectives, capabilities, and services that external stakeholders depend on are understood."
+    "subcategory_text": "Critical objectives, capabilities, and services that external stakeholders depend on or expect from the organization are understood and communicated"
   },
   {
     "function_id": "GV",
@@ -37,7 +37,7 @@
     "category_id": "GV.OC",
     "category_name": "Organizational Context",
     "subcategory_id": "GV.OC-05",
-    "subcategory_text": "Outcomes, capabilities, and services that the organization depends on are understood and communicated."
+    "subcategory_text": "Outcomes, capabilities, and services that the organization depends on are understood and communicated"
   },
   {
     "function_id": "GV",
@@ -45,7 +45,7 @@
     "category_id": "GV.RM",
     "category_name": "Risk Management Strategy",
     "subcategory_id": "GV.RM-01",
-    "subcategory_text": "Risk management objectives are established and agreed to by organizational stakeholders."
+    "subcategory_text": "Risk management objectives are established and agreed to by organizational stakeholders"
   },
   {
     "function_id": "GV",
@@ -53,7 +53,7 @@
     "category_id": "GV.RM",
     "category_name": "Risk Management Strategy",
     "subcategory_id": "GV.RM-02",
-    "subcategory_text": "Risk appetite and risk tolerance statements are established, communicated, and maintained."
+    "subcategory_text": "Risk appetite and risk tolerance statements are established, communicated, and maintained"
   },
   {
     "function_id": "GV",
@@ -61,7 +61,7 @@
     "category_id": "GV.RM",
     "category_name": "Risk Management Strategy",
     "subcategory_id": "GV.RM-03",
-    "subcategory_text": "Cybersecurity risk management activities are included in enterprise risk management (ERM) processes."
+    "subcategory_text": "Cybersecurity risk management activities and outcomes are included in enterprise risk management processes"
   },
   {
     "function_id": "GV",
@@ -69,7 +69,7 @@
     "category_id": "GV.RM",
     "category_name": "Risk Management Strategy",
     "subcategory_id": "GV.RM-04",
-    "subcategory_text": "Strategic direction for risk response options is established and communicated."
+    "subcategory_text": "Strategic direction that describes appropriate risk response options is established and communicated"
   },
   {
     "function_id": "GV",
@@ -77,7 +77,7 @@
     "category_id": "GV.RM",
     "category_name": "Risk Management Strategy",
     "subcategory_id": "GV.RM-05",
-    "subcategory_text": "Lines of communication to management and stakeholders are established for risk-related information."
+    "subcategory_text": "Lines of communication across the organization are established for cybersecurity risks, including risks from suppliers and other third parties"
   },
   {
     "function_id": "GV",
@@ -85,7 +85,7 @@
     "category_id": "GV.RM",
     "category_name": "Risk Management Strategy",
     "subcategory_id": "GV.RM-06",
-    "subcategory_text": "A standardized method for calculating, documenting, and reporting risk is established."
+    "subcategory_text": "A standardized method for calculating, documenting, categorizing, and prioritizing cybersecurity risks is established and communicated"
   },
   {
     "function_id": "GV",
@@ -93,7 +93,7 @@
     "category_id": "GV.RM",
     "category_name": "Risk Management Strategy",
     "subcategory_id": "GV.RM-07",
-    "subcategory_text": "Strategic opportunities to improve the security and resilience of systems are identified and prioritized."
+    "subcategory_text": "Strategic opportunities (i.e., positive risks) are characterized and are included in organizational cybersecurity risk discussions"
   },
   {
     "function_id": "GV",
@@ -101,7 +101,7 @@
     "category_id": "GV.RR",
     "category_name": "Roles, Responsibilities, and Authorities",
     "subcategory_id": "GV.RR-01",
-    "subcategory_text": "Organizational leadership is responsible and accountable for cybersecurity risk decisions."
+    "subcategory_text": "Organizational leadership is responsible and accountable for cybersecurity risk and fosters a culture that is risk-aware, ethical, and continually improving"
   },
   {
     "function_id": "GV",
@@ -109,7 +109,7 @@
     "category_id": "GV.RR",
     "category_name": "Roles, Responsibilities, and Authorities",
     "subcategory_id": "GV.RR-02",
-    "subcategory_text": "Roles, responsibilities, and authorities for cybersecurity risk management are established and communicated."
+    "subcategory_text": "Roles, responsibilities, and authorities related to cybersecurity risk management are established, communicated, understood, and enforced"
   },
   {
     "function_id": "GV",
@@ -117,7 +117,7 @@
     "category_id": "GV.RR",
     "category_name": "Roles, Responsibilities, and Authorities",
     "subcategory_id": "GV.RR-03",
-    "subcategory_text": "Cybersecurity is integrated into human resources practices (hiring, onboarding, performance reviews)."
+    "subcategory_text": "Adequate resources are allocated commensurate with the cybersecurity risk strategy, roles, responsibilities, and policies"
   },
   {
     "function_id": "GV",
@@ -125,7 +125,7 @@
     "category_id": "GV.RR",
     "category_name": "Roles, Responsibilities, and Authorities",
     "subcategory_id": "GV.RR-04",
-    "subcategory_text": "Adequate resources (personnel, budget, tools) are provided to the cybersecurity program."
+    "subcategory_text": "Cybersecurity is included in human resources practices"
   },
   {
     "function_id": "GV",
@@ -133,7 +133,7 @@
     "category_id": "GV.PO",
     "category_name": "Policy",
     "subcategory_id": "GV.PO-01",
-    "subcategory_text": "Organizational cybersecurity policies are established, communicated, and enforced."
+    "subcategory_text": "Policy for managing cybersecurity risks is established based on organizational context, cybersecurity strategy, and priorities and is communicated and enforced"
   },
   {
     "function_id": "GV",
@@ -141,7 +141,7 @@
     "category_id": "GV.PO",
     "category_name": "Policy",
     "subcategory_id": "GV.PO-02",
-    "subcategory_text": "Policies and procedures are reviewed and updated to reflect changes in requirements and threats."
+    "subcategory_text": "Policy for managing cybersecurity risks is reviewed, updated, communicated, and enforced to reflect changes in requirements, threats, technology, and organizational mission"
   },
   {
     "function_id": "GV",
@@ -149,7 +149,7 @@
     "category_id": "GV.OV",
     "category_name": "Oversight",
     "subcategory_id": "GV.OV-01",
-    "subcategory_text": "The cybersecurity risk management strategy and program are reviewed to assess their performance."
+    "subcategory_text": "Cybersecurity risk management strategy outcomes are reviewed to inform and adjust strategy and direction"
   },
   {
     "function_id": "GV",
@@ -157,7 +157,7 @@
     "category_id": "GV.OV",
     "category_name": "Oversight",
     "subcategory_id": "GV.OV-02",
-    "subcategory_text": "The cybersecurity strategy is adjusted to ensure coverage of organizational requirements."
+    "subcategory_text": "The cybersecurity risk management strategy is reviewed and adjusted to ensure coverage of organizational requirements and risks"
   },
   {
     "function_id": "GV",
@@ -165,87 +165,87 @@
     "category_id": "GV.OV",
     "category_name": "Oversight",
     "subcategory_id": "GV.OV-03",
-    "subcategory_text": "Cybersecurity risk management performance is evaluated for adjustments needed."
+    "subcategory_text": "Organizational cybersecurity risk management performance is evaluated and reviewed for adjustments needed"
   },
   {
     "function_id": "GV",
     "function_name": "GOVERN",
     "category_id": "GV.SC",
-    "category_name": "Supply Chain Risk Management",
+    "category_name": "Cybersecurity Supply Chain Risk Management",
     "subcategory_id": "GV.SC-01",
-    "subcategory_text": "A cybersecurity supply chain risk management (C-SCRM) program is established."
+    "subcategory_text": "A cybersecurity supply chain risk management program, strategy, objectives, policies, and processes are established and agreed to by organizational stakeholders"
   },
   {
     "function_id": "GV",
     "function_name": "GOVERN",
     "category_id": "GV.SC",
-    "category_name": "Supply Chain Risk Management",
+    "category_name": "Cybersecurity Supply Chain Risk Management",
     "subcategory_id": "GV.SC-02",
-    "subcategory_text": "Roles and responsibilities for suppliers, customers, and partners are established and coordinated."
+    "subcategory_text": "Cybersecurity roles and responsibilities for suppliers, customers, and partners are established, communicated, and coordinated internally and externally"
   },
   {
     "function_id": "GV",
     "function_name": "GOVERN",
     "category_id": "GV.SC",
-    "category_name": "Supply Chain Risk Management",
+    "category_name": "Cybersecurity Supply Chain Risk Management",
     "subcategory_id": "GV.SC-03",
-    "subcategory_text": "C-SCRM is integrated into cybersecurity and enterprise risk management processes."
+    "subcategory_text": "Cybersecurity supply chain risk management is integrated into cybersecurity and enterprise risk management, risk assessment, and improvement processes"
   },
   {
     "function_id": "GV",
     "function_name": "GOVERN",
     "category_id": "GV.SC",
-    "category_name": "Supply Chain Risk Management",
+    "category_name": "Cybersecurity Supply Chain Risk Management",
     "subcategory_id": "GV.SC-04",
-    "subcategory_text": "Suppliers are known and prioritized by criticality."
+    "subcategory_text": "Suppliers are known and prioritized by criticality"
   },
   {
     "function_id": "GV",
     "function_name": "GOVERN",
     "category_id": "GV.SC",
-    "category_name": "Supply Chain Risk Management",
+    "category_name": "Cybersecurity Supply Chain Risk Management",
     "subcategory_id": "GV.SC-05",
-    "subcategory_text": "Requirements for cybersecurity in supply chains are integrated into contracts."
+    "subcategory_text": "Requirements to address cybersecurity risks in supply chains are established, prioritized, and integrated into contracts and other types of agreements with suppliers and other relevant third parties"
   },
   {
     "function_id": "GV",
     "function_name": "GOVERN",
     "category_id": "GV.SC",
-    "category_name": "Supply Chain Risk Management",
+    "category_name": "Cybersecurity Supply Chain Risk Management",
     "subcategory_id": "GV.SC-06",
-    "subcategory_text": "Planning and due diligence are performed before entering new supplier relationships."
+    "subcategory_text": "Planning and due diligence are performed to reduce risks before entering into formal supplier or other third-party relationships"
   },
   {
     "function_id": "GV",
     "function_name": "GOVERN",
     "category_id": "GV.SC",
-    "category_name": "Supply Chain Risk Management",
+    "category_name": "Cybersecurity Supply Chain Risk Management",
     "subcategory_id": "GV.SC-07",
-    "subcategory_text": "Risks posed by a supplier are understood, recorded, prioritized, and monitored over the relationship."
+    "subcategory_text": "The risks posed by a supplier, their products and services, and other third parties are understood, recorded, prioritized, assessed, responded to, and monitored over the course of the relationship"
   },
   {
     "function_id": "GV",
     "function_name": "GOVERN",
     "category_id": "GV.SC",
-    "category_name": "Supply Chain Risk Management",
+    "category_name": "Cybersecurity Supply Chain Risk Management",
     "subcategory_id": "GV.SC-08",
-    "subcategory_text": "Relevant suppliers are included in incident planning, response, and recovery activities."
+    "subcategory_text": "Relevant suppliers and other third parties are included in incident planning, response, and recovery activities"
   },
   {
     "function_id": "GV",
     "function_name": "GOVERN",
     "category_id": "GV.SC",
-    "category_name": "Supply Chain Risk Management",
+    "category_name": "Cybersecurity Supply Chain Risk Management",
     "subcategory_id": "GV.SC-09",
-    "subcategory_text": "Supply chain practices are monitored throughout the technology product/service life cycle."
+    "subcategory_text": "Supply chain security practices are integrated into cybersecurity and enterprise risk management programs, and their performance is monitored throughout the technology product and service life cycle"
   },
   {
     "function_id": "GV",
     "function_name": "GOVERN",
     "category_id": "GV.SC",
-    "category_name": "Supply Chain Risk Management",
+    "category_name": "Cybersecurity Supply Chain Risk Management",
     "subcategory_id": "GV.SC-10",
-    "subcategory_text": "Plans include provisions for activities that occur after a partnership or agreement ends."
+    "subcategory_text": "Cybersecurity supply chain risk management plans include provisions for activities that occur after the conclusion of a partnership or service agreement"
   },
   {
     "function_id": "ID",
@@ -253,7 +253,7 @@
     "category_id": "ID.AM",
     "category_name": "Asset Management",
     "subcategory_id": "ID.AM-01",
-    "subcategory_text": "Inventories of hardware managed by the organization are maintained."
+    "subcategory_text": "Inventories of hardware managed by the organization are maintained"
   },
   {
     "function_id": "ID",
@@ -261,7 +261,7 @@
     "category_id": "ID.AM",
     "category_name": "Asset Management",
     "subcategory_id": "ID.AM-02",
-    "subcategory_text": "Inventories of software, services, and systems managed by the organization are maintained."
+    "subcategory_text": "Inventories of software, services, and systems managed by the organization are maintained"
   },
   {
     "function_id": "ID",
@@ -269,7 +269,7 @@
     "category_id": "ID.AM",
     "category_name": "Asset Management",
     "subcategory_id": "ID.AM-03",
-    "subcategory_text": "Representations of authorized network communications and data flows are maintained."
+    "subcategory_text": "Representations of the organization’s authorized network communication and internal and external network data flows are maintained"
   },
   {
     "function_id": "ID",
@@ -277,7 +277,7 @@
     "category_id": "ID.AM",
     "category_name": "Asset Management",
     "subcategory_id": "ID.AM-04",
-    "subcategory_text": "Inventories of services provided by suppliers are maintained."
+    "subcategory_text": "Inventories of services provided by suppliers are maintained"
   },
   {
     "function_id": "ID",
@@ -285,7 +285,7 @@
     "category_id": "ID.AM",
     "category_name": "Asset Management",
     "subcategory_id": "ID.AM-05",
-    "subcategory_text": "Assets are prioritized based on classification, criticality, and impact on the mission."
+    "subcategory_text": "Assets are prioritized based on classification, criticality, resources, and impact on the mission"
   },
   {
     "function_id": "ID",
@@ -293,7 +293,7 @@
     "category_id": "ID.AM",
     "category_name": "Asset Management",
     "subcategory_id": "ID.AM-07",
-    "subcategory_text": "Inventories of data and corresponding metadata are maintained."
+    "subcategory_text": "Inventories of data and corresponding metadata for designated data types are maintained"
   },
   {
     "function_id": "ID",
@@ -301,7 +301,7 @@
     "category_id": "ID.AM",
     "category_name": "Asset Management",
     "subcategory_id": "ID.AM-08",
-    "subcategory_text": "Systems, hardware, software, and data are managed throughout their life cycles."
+    "subcategory_text": "Systems, hardware, software, services, and data are managed throughout their life cycles"
   },
   {
     "function_id": "ID",
@@ -309,7 +309,7 @@
     "category_id": "ID.RA",
     "category_name": "Risk Assessment",
     "subcategory_id": "ID.RA-01",
-    "subcategory_text": "Vulnerabilities in assets are identified, validated, and recorded."
+    "subcategory_text": "Vulnerabilities in assets are identified, validated, and recorded"
   },
   {
     "function_id": "ID",
@@ -317,7 +317,7 @@
     "category_id": "ID.RA",
     "category_name": "Risk Assessment",
     "subcategory_id": "ID.RA-02",
-    "subcategory_text": "Cyber threat intelligence is received from information-sharing forums and sources."
+    "subcategory_text": "Cyber threat intelligence is received from information sharing forums and sources"
   },
   {
     "function_id": "ID",
@@ -325,7 +325,7 @@
     "category_id": "ID.RA",
     "category_name": "Risk Assessment",
     "subcategory_id": "ID.RA-03",
-    "subcategory_text": "Internal and external threats to the organization are identified and recorded."
+    "subcategory_text": "Internal and external threats to the organization are identified and recorded"
   },
   {
     "function_id": "ID",
@@ -333,7 +333,7 @@
     "category_id": "ID.RA",
     "category_name": "Risk Assessment",
     "subcategory_id": "ID.RA-04",
-    "subcategory_text": "Potential impacts and likelihoods of threats exploiting vulnerabilities are identified."
+    "subcategory_text": "Potential impacts and likelihoods of threats exploiting vulnerabilities are identified and recorded"
   },
   {
     "function_id": "ID",
@@ -341,7 +341,7 @@
     "category_id": "ID.RA",
     "category_name": "Risk Assessment",
     "subcategory_id": "ID.RA-05",
-    "subcategory_text": "Threats, vulnerabilities, and impacts are used to understand inherent risk."
+    "subcategory_text": "Threats, vulnerabilities, likelihoods, and impacts are used to understand inherent risk and inform risk response prioritization"
   },
   {
     "function_id": "ID",
@@ -349,7 +349,7 @@
     "category_id": "ID.RA",
     "category_name": "Risk Assessment",
     "subcategory_id": "ID.RA-06",
-    "subcategory_text": "Risk responses are chosen, prioritized, planned, and tracked."
+    "subcategory_text": "Risk responses are chosen, prioritized, planned, tracked, and communicated"
   },
   {
     "function_id": "ID",
@@ -357,7 +357,7 @@
     "category_id": "ID.RA",
     "category_name": "Risk Assessment",
     "subcategory_id": "ID.RA-07",
-    "subcategory_text": "Changes and exceptions are managed and assessed for risk impact."
+    "subcategory_text": "Changes and exceptions are managed, assessed for risk impact, recorded, and tracked"
   },
   {
     "function_id": "ID",
@@ -365,7 +365,7 @@
     "category_id": "ID.RA",
     "category_name": "Risk Assessment",
     "subcategory_id": "ID.RA-08",
-    "subcategory_text": "Processes for receiving and responding to vulnerability disclosures are established."
+    "subcategory_text": "Processes for receiving, analyzing, and responding to vulnerability disclosures are established"
   },
   {
     "function_id": "ID",
@@ -373,7 +373,7 @@
     "category_id": "ID.RA",
     "category_name": "Risk Assessment",
     "subcategory_id": "ID.RA-09",
-    "subcategory_text": "The risk of adverse events impacting privacy and civil liberties is assessed."
+    "subcategory_text": "The authenticity and integrity of hardware and software are assessed prior to acquisition and use"
   },
   {
     "function_id": "ID",
@@ -381,7 +381,7 @@
     "category_id": "ID.RA",
     "category_name": "Risk Assessment",
     "subcategory_id": "ID.RA-10",
-    "subcategory_text": "Risk assessments are performed at regular intervals and in response to changes."
+    "subcategory_text": "Critical suppliers are assessed prior to acquisition"
   },
   {
     "function_id": "ID",
@@ -389,7 +389,7 @@
     "category_id": "ID.IM",
     "category_name": "Improvement",
     "subcategory_id": "ID.IM-01",
-    "subcategory_text": "Improvements are identified from evaluations, audits, and past incidents."
+    "subcategory_text": "Improvements are identified from evaluations"
   },
   {
     "function_id": "ID",
@@ -397,7 +397,7 @@
     "category_id": "ID.IM",
     "category_name": "Improvement",
     "subcategory_id": "ID.IM-02",
-    "subcategory_text": "Improvements are identified from security tests and exercises (e.g., red teaming)."
+    "subcategory_text": "Improvements are identified from security tests and exercises, including those done in coordination with suppliers and relevant third parties"
   },
   {
     "function_id": "ID",
@@ -405,7 +405,7 @@
     "category_id": "ID.IM",
     "category_name": "Improvement",
     "subcategory_id": "ID.IM-03",
-    "subcategory_text": "Improvements are identified from the execution of operational processes."
+    "subcategory_text": "Improvements are identified from execution of operational processes, procedures, and activities"
   },
   {
     "function_id": "ID",
@@ -413,7 +413,7 @@
     "category_id": "ID.IM",
     "category_name": "Improvement",
     "subcategory_id": "ID.IM-04",
-    "subcategory_text": "Response and recovery plans are established, maintained, and improved."
+    "subcategory_text": "Incident response plans and other cybersecurity plans that affect operations are established, communicated, maintained, and improved"
   },
   {
     "function_id": "PR",
@@ -421,7 +421,7 @@
     "category_id": "PR.AA",
     "category_name": "Identity Management, Authentication, and Access Control",
     "subcategory_id": "PR.AA-01",
-    "subcategory_text": "Identities and credentials for authorized users, services, and hardware are managed."
+    "subcategory_text": "Identities and credentials for authorized users, services, and hardware are managed by the organization"
   },
   {
     "function_id": "PR",
@@ -429,7 +429,7 @@
     "category_id": "PR.AA",
     "category_name": "Identity Management, Authentication, and Access Control",
     "subcategory_id": "PR.AA-02",
-    "subcategory_text": "Identities are proofed and bound to credentials based on the context of interactions."
+    "subcategory_text": "Identities are proofed and bound to credentials based on the context of interactions"
   },
   {
     "function_id": "PR",
@@ -437,7 +437,7 @@
     "category_id": "PR.AA",
     "category_name": "Identity Management, Authentication, and Access Control",
     "subcategory_id": "PR.AA-03",
-    "subcategory_text": "Users, services, and hardware are authenticated (e.g., Multi-Factor Authentication)."
+    "subcategory_text": "Users, services, and hardware are authenticated"
   },
   {
     "function_id": "PR",
@@ -445,7 +445,7 @@
     "category_id": "PR.AA",
     "category_name": "Identity Management, Authentication, and Access Control",
     "subcategory_id": "PR.AA-04",
-    "subcategory_text": "Identity assertions are protected, conveyed, and verified."
+    "subcategory_text": "Identity assertions are protected, conveyed, and verified"
   },
   {
     "function_id": "PR",
@@ -453,7 +453,7 @@
     "category_id": "PR.AA",
     "category_name": "Identity Management, Authentication, and Access Control",
     "subcategory_id": "PR.AA-05",
-    "subcategory_text": "Access permissions are managed, enforced, and reviewed (Least Privilege)."
+    "subcategory_text": "Access permissions, entitlements, and authorizations are defined in a policy, managed, enforced, and reviewed, and incorporate the principles of least privilege and separation of duties"
   },
   {
     "function_id": "PR",
@@ -461,7 +461,7 @@
     "category_id": "PR.AA",
     "category_name": "Identity Management, Authentication, and Access Control",
     "subcategory_id": "PR.AA-06",
-    "subcategory_text": "Physical access to assets is managed, monitored, and enforced."
+    "subcategory_text": "Physical access to assets is managed, monitored, and enforced commensurate with risk"
   },
   {
     "function_id": "PR",
@@ -469,7 +469,7 @@
     "category_id": "PR.AT",
     "category_name": "Awareness and Training",
     "subcategory_id": "PR.AT-01",
-    "subcategory_text": "All personnel are provided with general cybersecurity awareness and training."
+    "subcategory_text": "Personnel are provided with awareness and training so that they possess the knowledge and skills to perform general tasks with cybersecurity risks in mind"
   },
   {
     "function_id": "PR",
@@ -477,7 +477,7 @@
     "category_id": "PR.AT",
     "category_name": "Awareness and Training",
     "subcategory_id": "PR.AT-02",
-    "subcategory_text": "Personnel in specialized roles are provided with specific skills-based training."
+    "subcategory_text": "Individuals in specialized roles are provided with awareness and training so that they possess the knowledge and skills to perform relevant tasks with cybersecurity risks in mind"
   },
   {
     "function_id": "PR",
@@ -485,7 +485,7 @@
     "category_id": "PR.DS",
     "category_name": "Data Security",
     "subcategory_id": "PR.DS-01",
-    "subcategory_text": "Confidentiality, integrity, and availability of data-at-rest are protected."
+    "subcategory_text": "The confidentiality, integrity, and availability of data-at-rest are protected"
   },
   {
     "function_id": "PR",
@@ -493,7 +493,7 @@
     "category_id": "PR.DS",
     "category_name": "Data Security",
     "subcategory_id": "PR.DS-02",
-    "subcategory_text": "Confidentiality, integrity, and availability of data-in-transit are protected."
+    "subcategory_text": "The confidentiality, integrity, and availability of data-in-transit are protected"
   },
   {
     "function_id": "PR",
@@ -501,7 +501,7 @@
     "category_id": "PR.DS",
     "category_name": "Data Security",
     "subcategory_id": "PR.DS-10",
-    "subcategory_text": "Confidentiality, integrity, and availability of data-in-use are protected."
+    "subcategory_text": "The confidentiality, integrity, and availability of data-in-use are protected"
   },
   {
     "function_id": "PR",
@@ -509,7 +509,7 @@
     "category_id": "PR.DS",
     "category_name": "Data Security",
     "subcategory_id": "PR.DS-11",
-    "subcategory_text": "Backups of data are created, protected, maintained, and tested."
+    "subcategory_text": "Backups of data are created, protected, maintained, and tested"
   },
   {
     "function_id": "PR",
@@ -517,7 +517,7 @@
     "category_id": "PR.PS",
     "category_name": "Platform Security",
     "subcategory_id": "PR.PS-01",
-    "subcategory_text": "Configuration management practices are established and applied (hardening)."
+    "subcategory_text": "Configuration management practices are established and applied"
   },
   {
     "function_id": "PR",
@@ -525,7 +525,7 @@
     "category_id": "PR.PS",
     "category_name": "Platform Security",
     "subcategory_id": "PR.PS-02",
-    "subcategory_text": "Software is maintained, replaced, and removed commensurate with risk."
+    "subcategory_text": "Software is maintained, replaced, and removed commensurate with risk"
   },
   {
     "function_id": "PR",
@@ -533,7 +533,7 @@
     "category_id": "PR.PS",
     "category_name": "Platform Security",
     "subcategory_id": "PR.PS-03",
-    "subcategory_text": "Hardware is maintained, replaced, and removed commensurate with risk."
+    "subcategory_text": "Hardware is maintained, replaced, and removed commensurate with risk"
   },
   {
     "function_id": "PR",
@@ -541,7 +541,7 @@
     "category_id": "PR.PS",
     "category_name": "Platform Security",
     "subcategory_id": "PR.PS-04",
-    "subcategory_text": "Log records are generated and made available for monitoring."
+    "subcategory_text": "Log records are generated and made available for continuous monitoring"
   },
   {
     "function_id": "PR",
@@ -549,7 +549,7 @@
     "category_id": "PR.PS",
     "category_name": "Platform Security",
     "subcategory_id": "PR.PS-05",
-    "subcategory_text": "Installation and execution of unauthorized software are prevented."
+    "subcategory_text": "Installation and execution of unauthorized software are prevented"
   },
   {
     "function_id": "PR",
@@ -557,7 +557,7 @@
     "category_id": "PR.PS",
     "category_name": "Platform Security",
     "subcategory_id": "PR.PS-06",
-    "subcategory_text": "Secure software development practices are integrated into the SDLC."
+    "subcategory_text": "Secure software development practices are integrated, and their performance is monitored throughout the software development life cycle"
   },
   {
     "function_id": "PR",
@@ -565,7 +565,7 @@
     "category_id": "PR.IR",
     "category_name": "Technology Infrastructure Resilience",
     "subcategory_id": "PR.IR-01",
-    "subcategory_text": "Networks and environments are protected from unauthorized logical access."
+    "subcategory_text": "Networks and environments are protected from unauthorized logical access and usage"
   },
   {
     "function_id": "PR",
@@ -573,7 +573,7 @@
     "category_id": "PR.IR",
     "category_name": "Technology Infrastructure Resilience",
     "subcategory_id": "PR.IR-02",
-    "subcategory_text": "Assets are protected from environmental threats (fire, flood, etc.)."
+    "subcategory_text": "The organization’s technology assets are protected from environmental threats"
   },
   {
     "function_id": "PR",
@@ -581,7 +581,7 @@
     "category_id": "PR.IR",
     "category_name": "Technology Infrastructure Resilience",
     "subcategory_id": "PR.IR-03",
-    "subcategory_text": "Resilience mechanisms are implemented to maintain requirements in adverse situations."
+    "subcategory_text": "Mechanisms are implemented to achieve resilience requirements in normal and adverse situations"
   },
   {
     "function_id": "PR",
@@ -589,7 +589,7 @@
     "category_id": "PR.IR",
     "category_name": "Technology Infrastructure Resilience",
     "subcategory_id": "PR.IR-04",
-    "subcategory_text": "Adequate resource capacity is maintained to ensure availability."
+    "subcategory_text": "Adequate resource capacity to ensure availability is maintained"
   },
   {
     "function_id": "DE",
@@ -597,7 +597,7 @@
     "category_id": "DE.CM",
     "category_name": "Continuous Monitoring",
     "subcategory_id": "DE.CM-01",
-    "subcategory_text": "Networks and network services are monitored for adverse events."
+    "subcategory_text": "Networks and network services are monitored to find potentially adverse events"
   },
   {
     "function_id": "DE",
@@ -605,7 +605,7 @@
     "category_id": "DE.CM",
     "category_name": "Continuous Monitoring",
     "subcategory_id": "DE.CM-02",
-    "subcategory_text": "The physical environment is monitored for adverse events."
+    "subcategory_text": "The physical environment is monitored to find potentially adverse events"
   },
   {
     "function_id": "DE",
@@ -613,7 +613,7 @@
     "category_id": "DE.CM",
     "category_name": "Continuous Monitoring",
     "subcategory_id": "DE.CM-03",
-    "subcategory_text": "Personnel activity and technology usage are monitored for adverse events."
+    "subcategory_text": "Personnel activity and technology usage are monitored to find potentially adverse events"
   },
   {
     "function_id": "DE",
@@ -621,7 +621,7 @@
     "category_id": "DE.CM",
     "category_name": "Continuous Monitoring",
     "subcategory_id": "DE.CM-06",
-    "subcategory_text": "External service provider activities are monitored for adverse events."
+    "subcategory_text": "External service provider activities and services are monitored to find potentially adverse events"
   },
   {
     "function_id": "DE",
@@ -629,7 +629,7 @@
     "category_id": "DE.CM",
     "category_name": "Continuous Monitoring",
     "subcategory_id": "DE.CM-09",
-    "subcategory_text": "Hardware, software, and data are monitored to find potentially adverse events."
+    "subcategory_text": "Computing hardware and software, runtime environments, and their data are monitored to find potentially adverse events"
   },
   {
     "function_id": "DE",
@@ -637,7 +637,7 @@
     "category_id": "DE.AE",
     "category_name": "Adverse Event Analysis",
     "subcategory_id": "DE.AE-02",
-    "subcategory_text": "Potentially adverse events are analyzed to understand associated activities."
+    "subcategory_text": "Potentially adverse events are analyzed to better understand associated activities"
   },
   {
     "function_id": "DE",
@@ -645,7 +645,7 @@
     "category_id": "DE.AE",
     "category_name": "Adverse Event Analysis",
     "subcategory_id": "DE.AE-03",
-    "subcategory_text": "Information is correlated from multiple sources to analyze events."
+    "subcategory_text": "Information is correlated from multiple sources"
   },
   {
     "function_id": "DE",
@@ -653,7 +653,7 @@
     "category_id": "DE.AE",
     "category_name": "Adverse Event Analysis",
     "subcategory_id": "DE.AE-04",
-    "subcategory_text": "The estimated impact and scope of adverse events are understood."
+    "subcategory_text": "The estimated impact and scope of adverse events are understood"
   },
   {
     "function_id": "DE",
@@ -661,7 +661,7 @@
     "category_id": "DE.AE",
     "category_name": "Adverse Event Analysis",
     "subcategory_id": "DE.AE-06",
-    "subcategory_text": "Information on adverse events is provided to authorized staff and tools."
+    "subcategory_text": "Information on adverse events is provided to authorized staff and tools"
   },
   {
     "function_id": "DE",
@@ -669,7 +669,7 @@
     "category_id": "DE.AE",
     "category_name": "Adverse Event Analysis",
     "subcategory_id": "DE.AE-07",
-    "subcategory_text": "Cyber threat intelligence is integrated into the analysis of adverse events."
+    "subcategory_text": "Cyber threat intelligence and other contextual information are integrated into the analysis"
   },
   {
     "function_id": "DE",
@@ -677,7 +677,7 @@
     "category_id": "DE.AE",
     "category_name": "Adverse Event Analysis",
     "subcategory_id": "DE.AE-08",
-    "subcategory_text": "Incidents are declared when adverse events meet defined criteria."
+    "subcategory_text": "Incidents are declared when adverse events meet the defined incident criteria"
   },
   {
     "function_id": "RS",
@@ -685,7 +685,7 @@
     "category_id": "RS.MA",
     "category_name": "Incident Management",
     "subcategory_id": "RS.MA-01",
-    "subcategory_text": "The incident response plan is executed in coordination with relevant third parties."
+    "subcategory_text": "The incident response plan is executed in coordination with relevant third parties once an incident is declared"
   },
   {
     "function_id": "RS",
@@ -693,7 +693,7 @@
     "category_id": "RS.MA",
     "category_name": "Incident Management",
     "subcategory_id": "RS.MA-02",
-    "subcategory_text": "Incident reports are triaged and validated."
+    "subcategory_text": "Incident reports are triaged and validated"
   },
   {
     "function_id": "RS",
@@ -701,7 +701,7 @@
     "category_id": "RS.MA",
     "category_name": "Incident Management",
     "subcategory_id": "RS.MA-03",
-    "subcategory_text": "Incidents are categorized and prioritized."
+    "subcategory_text": "Incidents are categorized and prioritized"
   },
   {
     "function_id": "RS",
@@ -709,7 +709,7 @@
     "category_id": "RS.MA",
     "category_name": "Incident Management",
     "subcategory_id": "RS.MA-04",
-    "subcategory_text": "Incidents are escalated or elevated as needed."
+    "subcategory_text": "Incidents are escalated or elevated as needed"
   },
   {
     "function_id": "RS",
@@ -717,7 +717,7 @@
     "category_id": "RS.MA",
     "category_name": "Incident Management",
     "subcategory_id": "RS.MA-05",
-    "subcategory_text": "Criteria for initiating incident recovery are applied."
+    "subcategory_text": "The criteria for initiating incident recovery are applied"
   },
   {
     "function_id": "RS",
@@ -725,7 +725,7 @@
     "category_id": "RS.AN",
     "category_name": "Incident Analysis",
     "subcategory_id": "RS.AN-03",
-    "subcategory_text": "Analysis determines what took place and the root cause of the incident."
+    "subcategory_text": "Analysis is performed to establish what has taken place during an incident and the root cause of the incident"
   },
   {
     "function_id": "RS",
@@ -733,7 +733,7 @@
     "category_id": "RS.AN",
     "category_name": "Incident Analysis",
     "subcategory_id": "RS.AN-06",
-    "subcategory_text": "Investigation actions are recorded; integrity and provenance are preserved."
+    "subcategory_text": "Actions performed during an investigation are recorded, and the records’ integrity and provenance are preserved"
   },
   {
     "function_id": "RS",
@@ -741,7 +741,7 @@
     "category_id": "RS.AN",
     "category_name": "Incident Analysis",
     "subcategory_id": "RS.AN-07",
-    "subcategory_text": "Incident data and metadata are collected and preserved."
+    "subcategory_text": "Incident data and metadata are collected, and their integrity and provenance are preserved"
   },
   {
     "function_id": "RS",
@@ -749,7 +749,7 @@
     "category_id": "RS.AN",
     "category_name": "Incident Analysis",
     "subcategory_id": "RS.AN-08",
-    "subcategory_text": "The incident's magnitude is estimated and validated."
+    "subcategory_text": "An incident’s magnitude is estimated and validated"
   },
   {
     "function_id": "RS",
@@ -757,7 +757,7 @@
     "category_id": "RS.CO",
     "category_name": "Incident Response Reporting and Communication",
     "subcategory_id": "RS.CO-02",
-    "subcategory_text": "Internal and external stakeholders are notified of incidents."
+    "subcategory_text": "Internal and external stakeholders are notified of incidents"
   },
   {
     "function_id": "RS",
@@ -765,15 +765,7 @@
     "category_id": "RS.CO",
     "category_name": "Incident Response Reporting and Communication",
     "subcategory_id": "RS.CO-03",
-    "subcategory_text": "Information is shared with designated stakeholders as required."
-  },
-  {
-    "function_id": "RS",
-    "function_name": "RESPOND",
-    "category_id": "RS.CO",
-    "category_name": "Incident Response Reporting and Communication",
-    "subcategory_id": "RS.CO-04",
-    "subcategory_text": "Voluntary information sharing occurs for situational awareness."
+    "subcategory_text": "Information is shared with designated internal and external stakeholders"
   },
   {
     "function_id": "RS",
@@ -781,7 +773,7 @@
     "category_id": "RS.MI",
     "category_name": "Incident Mitigation",
     "subcategory_id": "RS.MI-01",
-    "subcategory_text": "Incidents are contained to prevent spread."
+    "subcategory_text": "Incidents are contained"
   },
   {
     "function_id": "RS",
@@ -789,7 +781,7 @@
     "category_id": "RS.MI",
     "category_name": "Incident Mitigation",
     "subcategory_id": "RS.MI-02",
-    "subcategory_text": "Incidents are eradicated (e.g., removing malware, closing vulnerabilities)."
+    "subcategory_text": "Incidents are eradicated"
   },
   {
     "function_id": "RC",
@@ -797,7 +789,7 @@
     "category_id": "RC.RP",
     "category_name": "Incident Recovery Plan Execution",
     "subcategory_id": "RC.RP-01",
-    "subcategory_text": "The recovery portion of the incident response plan is executed once initiated."
+    "subcategory_text": "The recovery portion of the incident response plan is executed once initiated from the incident response process"
   },
   {
     "function_id": "RC",
@@ -805,7 +797,7 @@
     "category_id": "RC.RP",
     "category_name": "Incident Recovery Plan Execution",
     "subcategory_id": "RC.RP-02",
-    "subcategory_text": "Recovery actions are selected, scoped, prioritized, and performed."
+    "subcategory_text": "Recovery actions are selected, scoped, prioritized, and performed"
   },
   {
     "function_id": "RC",
@@ -813,7 +805,7 @@
     "category_id": "RC.RP",
     "category_name": "Incident Recovery Plan Execution",
     "subcategory_id": "RC.RP-03",
-    "subcategory_text": "Integrity of backups is verified before use for restoration."
+    "subcategory_text": "The integrity of backups and other restoration assets is verified before using them for restoration"
   },
   {
     "function_id": "RC",
@@ -821,7 +813,7 @@
     "category_id": "RC.RP",
     "category_name": "Incident Recovery Plan Execution",
     "subcategory_id": "RC.RP-04",
-    "subcategory_text": "Critical mission functions are considered to establish post-incident norms."
+    "subcategory_text": "Critical mission functions and cybersecurity risk management are considered to establish post-incident operational norms"
   },
   {
     "function_id": "RC",
@@ -829,7 +821,7 @@
     "category_id": "RC.RP",
     "category_name": "Incident Recovery Plan Execution",
     "subcategory_id": "RC.RP-05",
-    "subcategory_text": "Integrity of restored assets is verified; normal operating status is confirmed."
+    "subcategory_text": "The integrity of restored assets is verified, systems and services are restored, and normal operating status is confirmed"
   },
   {
     "function_id": "RC",
@@ -837,7 +829,7 @@
     "category_id": "RC.RP",
     "category_name": "Incident Recovery Plan Execution",
     "subcategory_id": "RC.RP-06",
-    "subcategory_text": "End of recovery is declared; documentation is completed."
+    "subcategory_text": "The end of incident recovery is declared based on criteria, and incident- related documentation is completed"
   },
   {
     "function_id": "RC",
@@ -845,7 +837,7 @@
     "category_id": "RC.CO",
     "category_name": "Incident Recovery Communication",
     "subcategory_id": "RC.CO-03",
-    "subcategory_text": "Recovery activities and progress are communicated to stakeholders."
+    "subcategory_text": "Recovery activities and progress in restoring operational capabilities are communicated to designated internal and external stakeholders"
   },
   {
     "function_id": "RC",
@@ -853,6 +845,6 @@
     "category_id": "RC.CO",
     "category_name": "Incident Recovery Communication",
     "subcategory_id": "RC.CO-04",
-    "subcategory_text": "Public updates on incident recovery are shared using approved messaging."
+    "subcategory_text": "Public updates on incident recovery are shared using approved methods and messaging"
   }
 ]
